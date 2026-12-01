@@ -1,2 +1,2 @@
 # learngit2
-learning git
+learning git modifying readm
